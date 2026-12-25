@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CleanGuard</string>
+
+    <string name="status_off">Off</string>
+    <string name="detail_off">Finish the steps below, then turn protection on.</string>
+    <string name="turn_on">Turn on protection</string>
+    <string name="status_on">Protected</string>
+    <string name="detail_on">Adult sites are blocked, and explicit words and pictures in your apps get covered. Turning this off takes a 30-minute wait.</string>
+    <string name="status_partly">Partly on</string>
+    <string name="ask_off">Ask to turn off</string>
+    <string name="detail_waiting">You can turn protection off when this reaches zero. Until then everything stays blocked. Urges usually pass in less time than this.</string>
+    <string name="keep_on">Keep protection on</string>
+    <string name="detail_open">You can turn protection off now. When this runs out, the lock closes again.</string>
+    <string name="turn_off">Turn off protection</string>
+
+    <string name="setup_title">Set up</string>
+    <string name="step_vpn">Block adult sites</string>
+    <string name="step_vpn_why">Android calls this a VPN. It runs on your phone and only checks website names.</string>
+    <string name="step_guard">Cover explicit posts and pictures</string>
+    <string name="step_guard_why">In Accessibility, open CleanGuard (sometimes under Installed or Downloaded apps) and switch it on. Screens are checked on your phone and never saved or sent.</string>
+    <string name="restricted_help">Switch greyed out, or \"Restricted setting\"? Open App info, tap the three dots at the top right, choose \"Allow restricted settings\", then try again.</string>
+    <string name="open_app_info">Open App info</string>
+    <string name="step_battery">Keep running in the background</string>
+    <string name="step_battery_why">Stops the phone from closing CleanGuard to save battery.</string>
+    <string name="step_notes">Show alerts</string>
+    <string name="step_notes_why">Tells you if part of the protection stops working.</string>
+    <string name="allow">Allow</string>
+    <string name="done">Done</string>
+    <string name="finish_setup">First allow the site blocker and the screen guard above.</string>
+
+    <string name="strict_title">Strict mode</string>
+    <string name="strict_why">Also covers revealing pictures and small thumbnails. Expect more false alarms and more battery use.</string>
+    <string name="extra_title">Your own block list</string>
+    <string name="extra_why">Add a site (example.com) or a word. You can add any time; removing needs protection to be off or unlocked.</string>
+    <string name="extra_hint">Site or word</string>
+    <string name="add">Add</string>
+    <string name="remove">Remove</string>
+    <string name="extra_bad">Enter a site such as example.com, or up to five words.</string>
+    <string name="locked_change">Locked. Ask to turn off first, then change this after the wait.</string>
+
+    <string name="cover_title">Covered</string>
+    <string name="cover_text">This looked explicit, so CleanGuard hid it.</string>
+    <string name="cover_home">Go to home screen</string>
+    <string name="cover_back">Go back</string>
+    <string name="cover_skip">Scroll past it</string>
+    <string name="locked_toast">CleanGuard is locked. Open it and tap \"Ask to turn off\" to start the 30-minute wait.</string>
+
+    <!-- `marker` must appear word for word in guard_description: TamperGuard uses it to recognise that page. -->
+    <string name="marker" translatable="false">CleanGuard screen guard, ref 7Q4</string>
+    <string name="guard_description">Reads the words and pictures on screen to find explicit content and cover it. Everything is checked on this phone; nothing is saved or sent. While protection is locked, it also closes the settings pages that would switch CleanGuard off without the 30-minute wait.\n\nCleanGuard screen guard, ref 7Q4</string>
+
+    <string name="note_running">Protection is on</string>
+    <string name="note_running_text">Adult sites are blocked.</string>
+    <string name="note_problem">CleanGuard needs attention</string>
+    <string name="problem_vpn">Adult sites are not being blocked: another VPN is on, or permission was removed. Open CleanGuard and allow \"Block adult sites\".</string>
+    <string name="problem_guard">Explicit posts and pictures are not being covered. Open CleanGuard and allow the screen guard.</string>
+    <string name="problem_private_dns">Your phone uses a Private DNS server that skips the site blocker. In network settings, set Private DNS to Automatic.</string>
+    <string name="problem_model">The picture check could not start. Sites and words are still blocked.</string>
+</resources>

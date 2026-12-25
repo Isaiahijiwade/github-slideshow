@@ -1,0 +1,141 @@
+# Words the screen guard looks for. Format: <weight> <word or phrase>
+# A screen is covered at 10 points (each different term counts once), a search or web address at 4.
+# Lines starting with "ok" lower the score, so help and recovery pages stay readable.
+
+# Unmistakable
+10 porn video
+10 porn videos
+10 porn pics
+10 free porn
+10 watch porn
+10 sex video
+10 sex videos
+10 sex tape
+10 xxx video
+10 xxx videos
+10 nude pics
+10 send nudes
+10 nudes in bio
+10 hentai porn
+10 gay porn
+10 lesbian porn
+10 teen porn
+10 anal sex video
+10 onlyfans leak
+10 onlyfans leaks
+10 leaked onlyfans
+10 leaked nudes
+10 rule34
+10 rule 34
+10 pornhub
+10 xvideos
+10 xnxx
+10 xhamster
+10 redtube
+10 youporn
+10 spankbang
+10 brazzers
+10 chaturbate
+10 stripchat
+10 bongacams
+10 livejasmin
+10 cam4
+10 fansly
+10 nhentai
+10 redgifs
+10 eporner
+
+# Strong
+6 creampie
+6 gangbang
+6 bukkake
+6 deepthroat
+6 cumshot
+6 blowjob
+6 blowjobs
+6 handjob
+6 threesome
+6 milf
+6 milfs
+6 camgirl
+6 camgirls
+6 hentai
+6 futanari
+6 ahegao
+6 xxx
+6 onlyfans
+6 fuck me
+6 big tits
+6 big boobs
+6 big ass
+6 wet pussy
+6 big cock
+6 big dick
+6 sexting
+
+# Mild: explicit only in company
+4 porn
+4 porno
+4 pornstar
+4 pornstars
+4 pornographic
+4 nudes
+4 nsfw
+4 nude
+4 boobs
+4 tits
+4 titties
+4 pussy
+4 cum
+4 cumming
+4 dildo
+4 bdsm
+4 erotic
+4 erotica
+4 escort girls
+4 hookup tonight
+4 horny
+4 slut
+4 sluts
+3 naked
+3 cock
+3 dick
+3 fucking
+3 orgasm
+3 masturbate
+3 masturbating
+3 masturbation
+3 fetish
+3 kinky
+3 topless
+3 anal
+2 sex
+2 sexy
+2 18 only
+2 adults only
+2 lingerie
+2 uncensored
+
+# Help and recovery
+ok addiction
+ok recovery
+ok quit
+ok quitting
+ok stop watching
+ok how to stop
+ok nofap
+ok pornfree
+ok relapse
+ok therapy
+ok therapist
+ok counselling
+ok counseling
+ok support group
+ok health
+ok medical
+ok doctor
+ok cancer
+ok blocker
+ok education
+ok study
+ok research
