@@ -4,6 +4,7 @@
 
     <string name="status_off">Off</string>
     <string name="detail_off">Finish the steps below, then turn protection on.</string>
+    <string name="detail_ready">Ready. Once it is on, turning it off takes a 30-minute wait.</string>
     <string name="turn_on">Turn on protection</string>
     <string name="status_on">Protected</string>
     <string name="detail_on">Adult sites are blocked, and explicit words and pictures in your apps get covered. Turning this off takes a 30-minute wait.</string>

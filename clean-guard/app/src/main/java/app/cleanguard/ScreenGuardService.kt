@@ -40,6 +40,7 @@ class ScreenGuardService : AccessibilityService() {
     private var recheck = false
     private var lastShotAt = 0L
     private var shotRunningSince = 0L
+    private var checking = false // one picture at a time, however slow the phone
     private var lastLook: IntArray? = null
     private var lastWatchdogAt = 0L
     private var lastBounceAt = 0L
@@ -145,7 +146,7 @@ class ScreenGuardService : AccessibilityService() {
     @android.annotation.TargetApi(30)
     private fun takeLook(pkg: String, root: AccessibilityNodeInfo) {
         val now = SystemClock.uptimeMillis()
-        if (shotRunningSince != 0L && now - shotRunningSince < 5000) { schedule(300); return }
+        if (checking || (shotRunningSince != 0L && now - shotRunningSince < 5000)) { schedule(300); return }
         val wait = lastShotAt + SHOT_GAP_MS - now
         if (wait > 0) { schedule(wait); return }
         val underCover = coveredApp != null
@@ -159,6 +160,8 @@ class ScreenGuardService : AccessibilityService() {
                 if (bitmap == null) { shotRunningSince = 0; return }
                 val look = thumbprint(bitmap)
                 if (!underCover && sameLook(look, lastLook)) { bitmap.recycle(); shotRunningSince = 0; return }
+                if (checking) { bitmap.recycle(); return }
+                checking = true
                 eyes.post {
                     val hit = try { model?.isExplicit(bitmap, store.strict) ?: false } catch (e: Exception) { Log.e(TAG, "picture check failed", e); false }
                     bitmap.recycle()
@@ -180,6 +183,7 @@ class ScreenGuardService : AccessibilityService() {
 
     private fun onVerdict(pkg: String, hit: Boolean, look: IntArray) {
         shotRunningSince = 0
+        checking = false
         lastLook = if (hit) null else look
         if (!store.lock.on || appRoot()?.packageName?.toString() != pkg) return
         if (hit) coverUp(pkg) else if (recheck || coveredApp == null) uncover()

@@ -126,7 +126,7 @@ class MainActivity : Activity() {
         second.visibility = View.GONE
         when (lock.phase) {
             Lock.Phase.OFF -> {
-                big.setText(R.string.status_off); detail.setText(R.string.detail_off); button.setText(R.string.turn_on)
+                big.setText(R.string.status_off); detail.setText(if (vpn && guard) R.string.detail_ready else R.string.detail_off); button.setText(R.string.turn_on)
             }
             Lock.Phase.LOCKED -> {
                 val broken = when {
